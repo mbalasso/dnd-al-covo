@@ -6,6 +6,22 @@
 
 Finché il personaggio indossa questo anello può lanciare l'incantesimo *Saltare* \[pag.322\], ma solo su se stesso.
 
+### **Anello di scudo mentale**
+
+*Anello, non comune. Richiede sintonia*
+
+Mentre il personaggio indossa questo anello, è immune alla magia che permette alle altre creature di leggere i suoi pensieri,
+scoprire se sta mentendo, conoscere il suo allineamento o determinare il suo tipo di creatura. Le creature possono comunicare
+telepaticamente con il personaggio solamente se egli lo consente. 
+
+Inoltre, può effettuare un'azione di Magia per rendere l'anello impercettibile finché non decide di renderlo nuovamente 
+percettibile con un'altra azione di Magia, non se lo toglie o muore.
+
+Se il personaggio muore mentre indossa l'anello, la sua anima entra dentro quest'ultimo, a meno che esso non ospiti un'altra
+anima. Il personaggio può rimanere nell'anello o raggiungere l'aldilà. Finché l'anima del personaggio si trova nell'anello, 
+può comunicare telepaticamente con qualsiasi creatura che lo indossi. La creatura che indossa l'anello non può impedire
+questa comunicazione telepatica. 
+
 ### **Bacchetta di Dardi Incantati**
 
 *Bacchetta, non comune*
@@ -114,6 +130,14 @@ Se bevi questa pozione, subisci 4d6 danni da veleno e devi superare un tiro salv
 *Oggetto meraviglioso, non comune*
 
 Concede vantaggio su una **prova di caratteristica** basata su Saggezza, una volta al giorno. Non vale per i tiri salvezza.
+
+### **Stivali alati**
+
+*Oggetto meraviglioso, non comune. Richiede sintonia*
+
+Questi stivali contengono 4 cariche e recuperano 1d4 cariche consumate all'alba di ogni giorno. Mentre indossa gli stivali,
+il personaggio può effettuare un'azione di Magia per consumare 1 carica, ottenendo una velocità di volo di 9 metri per 1 ora.
+Se il personaggio è in volo quando la durata si esaurisce, scende ad una velocità di 9 metri per round finché non atterra.
 
 ### **Verga del patto rispettato**
 
